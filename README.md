@@ -1,9 +1,7 @@
-
-More Updates Coming Soon !!!...
 📊 AI-Posture Correction System
 🎯 Project Overview
 The AI-Posture Correction System is an intelligent desktop application that uses computer vision and machine learning to monitor, analyze, and correct user posture in real-time. Built with Python, MediaPipe, and OpenCV, this system provides immediate feedback, detailed analytics, and proactive interventions to prevent posture-related health issues.
-
+More Updates Coming Soon !!!...
 🚀 Key Features
 🎥 Real-Time Posture Detection
 Multi-point Angle Calculation: Uses left ear, shoulder, and hip landmarks to calculate posture angle
